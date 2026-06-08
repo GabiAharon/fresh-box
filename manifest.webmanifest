@@ -1,0 +1,19 @@
+{
+  "name": "Fresh Box",
+  "short_name": "Fresh Box",
+  "description": "Smart modular freshness box landing page.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7fbf6",
+  "theme_color": "#5f927f",
+  "dir": "rtl",
+  "lang": "he",
+  "icons": [
+    {
+      "src": "fresh%20box%20.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

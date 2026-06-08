@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Fresh Box - אריזות חכמות למזון שמנטרות גזים, טמפרטורה ולחות בזמן אמת ומזהות ירידה בטריות לפני קלקול."
+    />
+    <meta name="theme-color" content="#5f927f" />
+    <meta property="og:title" content="Fresh Box | Smart freshness lab" />
+    <meta
+      property="og:description"
+      content="A smart modular box that helps households and restaurants waste less fresh produce."
+    />
+    <meta property="og:image" content="2.png" />
+    <title>Fresh Box | Smart freshness lab</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" as="image" href="2.png" />
+    <link rel="preload" as="image" href="1.png" />
+    <link rel="preload" as="image" href="fresh%20box%20.png" />
+    <link rel="preload" as="image" href="scrub-frames/frame_0001.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Rubik:wght@400;500;600;700;800;900&family=Secular+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">דלג לתוכן</a>
+    <div class="ambient" aria-hidden="true">
+      <span class="float-dot dot-a"></span>
+      <span class="float-dot dot-b"></span>
+      <span class="float-dot dot-c"></span>
+    </div>
+
+    <header class="topbar" data-reveal>
+      <a class="brand" href="#hero" aria-label="Fresh Box">
+        <img src="fresh%20box%20.png" alt="Fresh Box logo" />
+        <span>Fresh Box</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#solution" data-i18n="navSolution">פתרון</a>
+        <a href="#tech" data-i18n="navTech">טכנולוגיה</a>
+        <a href="#audience" data-i18n="navAudience">למי זה</a>
+        <a href="#team" data-i18n="navTeam">הקבוצה</a>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language">
+        <i data-lucide="languages" aria-hidden="true"></i>
+        <span data-i18n="languageButton">English</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow" data-i18n="eyebrow">חניכי שנה א' | מרכז יוניסטרים אילת</p>
+          <h1 data-i18n="heroTitle">אריזה שיודעת מתי האוכל עדיין בטוח.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Fresh Box מפתחת אריזות חכמות למזון שמנטרות גזים, טמפרטורה ולחות בזמן אמת, ומזהות ירידה בטריות לפני שהמזון מתקלקל.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#judge">
+              <i data-lucide="scan-line" aria-hidden="true"></i>
+              <span data-i18n="heroCta">אני שופט/ת - תנו לי את הפיץ'</span>
+            </a>
+            <a class="secondary-action" href="#tech">
+              <i data-lucide="cpu" aria-hidden="true"></i>
+              <span data-i18n="heroSecondary">איך זה עובד</span>
+            </a>
+          </div>
+          <div class="quick-stats" aria-label="Fresh Box highlights">
+            <div>
+              <strong data-count="24">24</strong><span>/7</span>
+              <small data-i18n="statWaste">ניטור רציף של תנאי האריזה</small>
+            </div>
+            <div>
+              <strong>3</strong>
+              <small data-i18n="statShelf">מדדים קריטיים: גזים, טמפרטורה ולחות</small>
+            </div>
+            <div>
+              <strong>Fresh Signal</strong>
+              <small data-i18n="statNose">איתות מוקדם כשהטריות מתחילה לרדת</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage" data-reveal>
+          <div class="sensor-ribbon" aria-hidden="true">
+            <span><i data-lucide="leaf"></i></span>
+            <span><i data-lucide="droplets"></i></span>
+            <span><i data-lucide="wifi"></i></span>
+          </div>
+          <img class="product-img" src="2.png" alt="Fresh Box smart storage box inside a refrigerator" />
+          <div class="phone-card" aria-label="Fresh Box app alert">
+            <div class="phone-top"></div>
+            <p data-i18n="phoneAlert">אריזת המזון בסיכון</p>
+            <strong data-i18n="phoneAction">בדקו טריות לפני שימוש</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="problem section-band" id="problem">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow" data-i18n="problemEyebrow">הבעיה</p>
+          <h2 data-i18n="problemTitle">הבעיה: מזון רגיש מתקלקל לפני שמישהו שם לב.</h2>
+          <p data-i18n="problemText">
+            בשר, דגים ומוצרי חלב מושפעים משינויים קטנים בגזים, בטמפרטורה ובלחות. לרוב אין סימן ברור בזמן, ואז הטריות יורדת, הבטיחות נפגעת ומזון טוב נזרק.
+          </p>
+        </div>
+
+        <div class="scrub-experience" data-video-scrub>
+          <div class="scrub-sticky">
+            <div class="scrub-copy">
+              <p class="eyebrow" data-i18n="scrubEyebrow">חוויה אינטראקטיבית</p>
+              <h3 data-i18n="scrubTitle">גללו או גררו כדי לראות איך סימני קלקול הופכים לאות טריות ברור.</h3>
+            </div>
+            <div class="scrub-shell">
+              <canvas
+                id="scrubCanvas"
+                class="scrub-canvas"
+                width="1280"
+                height="722"
+                role="img"
+                aria-label="Fresh Box before and after video scrub"
+              ></canvas>
+              <div class="scrub-atmosphere" aria-hidden="true">
+                <span class="gas-particle particle-a"></span>
+                <span class="gas-particle particle-b"></span>
+                <span class="gas-particle particle-c"></span>
+                <span class="gas-particle particle-d"></span>
+                <span class="scan-line"></span>
+              </div>
+              <div class="scrub-progress" aria-hidden="true">
+                <span></span>
+              </div>
+              <div class="scrub-loader" aria-hidden="true">
+                <strong data-i18n="scrubLoading">טוען חוויית גלילה</strong>
+                <span></span>
+              </div>
+            </div>
+            <div class="scrub-data-rail" aria-label="Fresh Box live freshness diagnostics">
+              <div class="data-pill data-pill-status">
+                <span data-i18n="hudPhaseLabel">מצב</span>
+                <strong data-phase-value>Risk Zone</strong>
+              </div>
+              <div class="data-pill">
+                <span data-i18n="hudRisk">סיכון קלקול</span>
+                <strong><b data-risk-value>96</b>%</strong>
+              </div>
+              <div class="data-pill">
+                <span data-i18n="hudEthylene">אתילן</span>
+                <strong><b data-ethylene-value>88</b>%</strong>
+              </div>
+              <div class="data-pill">
+                <span data-i18n="hudMoisture">לחות</span>
+                <strong><b data-moisture-value>82</b>%</strong>
+              </div>
+              <div class="data-pill data-pill-good">
+                <span data-i18n="hudFreshness">רעננות</span>
+                <strong><b data-freshness-value>8</b>%</strong>
+              </div>
+            </div>
+            <div class="scrub-story-rail" aria-label="Fresh Box story stages">
+              <div class="scrub-chip scrub-chip-a">
+                <span>01</span>
+                <strong data-i18n="scrubStepOne">הבעיה מתגלה</strong>
+              </div>
+              <div class="scrub-chip scrub-chip-b">
+                <span>02</span>
+                <strong data-i18n="scrubStepTwo">האריזה קוראת את התנאים</strong>
+              </div>
+              <div class="scrub-chip scrub-chip-c">
+                <span>03</span>
+                <strong data-i18n="scrubStepThree">התרעה בזמן, החלטה בטוחה</strong>
+              </div>
+            </div>
+            <div class="scrub-instructions">
+              <span data-i18n="scrubDesktop">עכבר: גלילה או גרירה על הסרטון</span>
+              <span data-i18n="scrubMobile">מובייל: גלילה בעמוד או גרירה ימינה/שמאלה</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="solution" id="solution">
+        <div class="solution-grid">
+          <div class="sticky-copy" data-reveal>
+            <p class="eyebrow" data-i18n="solutionEyebrow">הפתרון</p>
+            <h2 data-i18n="solutionTitle">לא לנחש לפי ריח או תאריך. לקבל אות טריות מהאריזה עצמה.</h2>
+            <p data-i18n="solutionText">
+              המיזם מציע אריזות חכמות שמזהות בזמן אמת שינויי גזים, טמפרטורה ולחות, ומתריעות על ירידה בטריות או תחילת קלקול במוצרים רגישים.
+            </p>
+          </div>
+          <div class="feature-stack">
+            <article class="feature-card" data-reveal>
+              <i data-lucide="wind" aria-hidden="true"></i>
+              <h3 data-i18n="featureEthyleneTitle">חיישני גזים</h3>
+              <p data-i18n="featureEthyleneText">זיהוי שינויים בהרכב הגזים באריזה שמעידים על ירידה בטריות או תחילת קלקול.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <i data-lucide="thermometer" aria-hidden="true"></i>
+              <h3 data-i18n="featureMoistureTitle">מעקב טמפרטורה</h3>
+              <p data-i18n="featureMoistureText">ניטור חריגות קור וחום שמשפיעות במיוחד על בשר, דגים ומוצרי חלב.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <i data-lucide="droplets" aria-hidden="true"></i>
+              <h3 data-i18n="featureNoseTitle">בקרת לחות</h3>
+              <p data-i18n="featureNoseText">זיהוי לחות חריגה שמאיצה קלקול, עובש ופגיעה באיכות המזון.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <i data-lucide="radio-tower" aria-hidden="true"></i>
+              <h3 data-i18n="featureInventoryTitle">ניטור בזמן אמת</h3>
+              <p data-i18n="featureInventoryText">אות פשוט וברור שמסייע למשפחות ולעסקים לדעת מתי המזון טרי ובטוח לצריכה.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tech-strip" id="tech" aria-label="Technology flow">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow" data-i18n="techEyebrow">מה קורה בתוך האריזה</p>
+          <h2 data-i18n="techTitle">האריזה קוראת את הסביבה של המזון ומתרגמת אותה להחלטה פשוטה.</h2>
+        </div>
+        <div class="flow" data-reveal>
+          <div class="flow-step">
+            <span>01</span>
+            <strong data-i18n="flowOne">מזהים שינויי גזים</strong>
+          </div>
+          <div class="flow-step">
+            <span>02</span>
+            <strong data-i18n="flowTwo">בודקים טמפרטורה</strong>
+          </div>
+          <div class="flow-step">
+            <span>03</span>
+            <strong data-i18n="flowThree">מנטרים לחות</strong>
+          </div>
+          <div class="flow-step">
+            <span>04</span>
+            <strong data-i18n="flowFour">מציגים אות טריות</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience" id="audience">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow" data-i18n="audienceEyebrow">קהל יעד</p>
+          <h2 data-i18n="audienceTitle">לכל מי שמחזיק מזון רגיש ורוצה לדעת בזמן.</h2>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card household" data-reveal>
+            <i data-lucide="home" aria-hidden="true"></i>
+            <h3 data-i18n="homeTitle">משפחות ובתים פרטיים</h3>
+            <p data-i18n="homeText">יותר ביטחון לפני שמגישים לילדים, פחות זריקות מיותרות, ופחות הסתמכות על ניחושים.</p>
+          </article>
+          <article class="audience-card restaurant" data-reveal>
+            <i data-lucide="utensils" aria-hidden="true"></i>
+            <h3 data-i18n="restaurantTitle">מסעדות ומטבחים קטנים</h3>
+            <p data-i18n="restaurantText">מעקב מוקדם אחרי חומרי גלם רגישים, צמצום פחת, ושכבת ביטחון נוספת לפני הגשה.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="team" id="team">
+        <div class="team-panel" data-reveal>
+          <div>
+            <p class="eyebrow" data-i18n="teamEyebrow">הקבוצה</p>
+            <h2 data-i18n="teamTitle">חניכי שנה א' ממרכז יוניסטרים אילת.</h2>
+            <p data-i18n="teamText">
+              Fresh Box נולד מתוך חיבור בין יזמות נוער לאתגר אמיתי: בטיחות מזון וצמצום בזבוז. השנה החניכים פועלים גם במסגרת שיתוף הפעולה של יוניסטרים עם משרד החקלאות וביטחון המזון, שמקרב אותם לעולמות החקלאות, שימור המזון ומערכות המזון.
+            </p>
+          </div>
+          <div class="team-callout">
+            <i data-lucide="message-circle" aria-hidden="true"></i>
+            <strong data-i18n="teamCtaTitle">בואו לדבר איתנו בדוכן</strong>
+            <span data-i18n="teamCtaText">נשמח להציג את הרעיון, לשמוע שאלות, ולקבל פידבק שיעזור להפוך את הקונספט למוצר אמיתי.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="honest" id="honest">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow" data-i18n="honestEyebrow">אנחנו בשלב קונספט</p>
+          <h2 data-i18n="honestTitle">האתגרים ברורים, וזה בדיוק מה שנבדוק בפיתוח.</h2>
+        </div>
+        <div class="challenge-row">
+          <span data-i18n="challengePrice">עלות חיישנים וקישוריות</span>
+          <span data-i18n="challengeMaintenance">תחזוקת פילטרים וסוללה</span>
+          <span data-i18n="challengeSpace">נפח בתוך המקרר</span>
+          <span data-i18n="challengeNoise">עומס התראות</span>
+          <span data-i18n="challengeAccuracy">דיוק זיהוי ריחות</span>
+        </div>
+      </section>
+
+      <section class="judge" id="judge">
+        <div class="judge-panel" data-reveal>
+          <img src="fresh%20box%20.png" alt="Fresh Box logo" />
+          <div>
+            <p class="eyebrow" data-i18n="judgeEyebrow">לשופטים</p>
+            <h2 data-i18n="judgeTitle">אם סרקת, אנחנו רוצים שתעצור/י בדוכן.</h2>
+            <p data-i18n="judgeText">
+              בואו להכיר את חניכי יוניסטרים אילת, לראות איך האריזה החכמה עובדת, ולדבר איתנו על בטיחות מזון, צמצום בזבוז והשלב הבא של Fresh Box.
+            </p>
+            <a class="primary-action" href="#hero">
+              <i data-lucide="arrow-up" aria-hidden="true"></i>
+              <span data-i18n="backTop">חזרה לראש העמוד</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p data-i18n="footerText">Fresh Box - חניכי שנה א' ממרכז יוניסטרים אילת.</p>
+    </footer>
+  </body>
+</html>
